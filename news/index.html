@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">spatialutils</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.0.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.0.3</span>
       </span>
     </div>
 
@@ -47,6 +47,14 @@
       <small>Source: <a href="https://github.com/FOR-CAST/spatialutils/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="page-header" data-toc-text="0.0.3" id="spatialutils-003">spatialutils 0.0.3<a class="anchor" aria-label="anchor" href="#spatialutils-003"></a></h2>
+<div class="section level3">
+<h3 id="new-features-0-0-3">New features<a class="anchor" aria-label="anchor" href="#new-features-0-0-3"></a></h3>
+<ul><li>
+<code><a href="../reference/clip_to_polygon.html">clip_to_polygon()</a></code> clips <code>sf</code> or <code>SpatVector</code> features to a polygon, not to its bounding box as <code><a href="https://r-spatial.github.io/sf/reference/st_crop.html" class="external-link">sf::st_crop()</a></code> does, so features in the corners of the box outside an irregular area are dropped. It keeps the input’s columns, CRS and geometry dimension (polygons stay polygons, lines stay lines), drops features that only touch the edge, and repairs invalid geometries first.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="0.0.2" id="spatialutils-002">spatialutils 0.0.2<a class="anchor" aria-label="anchor" href="#spatialutils-002"></a></h2>
 <div class="section level3">
