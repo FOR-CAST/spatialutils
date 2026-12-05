@@ -1,3 +1,12 @@
+# spatialutils (development version)
+
+## New features
+
+* `clip_to_polygon()` clips `sf` or `SpatVector` features to a polygon, not to its bounding box as
+  `sf::st_crop()` does, so features in the corners of the box outside an irregular area are dropped.
+  It keeps the input's columns, CRS and geometry dimension (polygons stay polygons, lines stay
+  lines), drops features that only touch the edge, and repairs invalid geometries first.
+
 # spatialutils 0.0.2
 
 ## New features
