@@ -11,6 +11,7 @@ Miscellaneous utilities to facilitate working with spatial data.
 \seealso{
 Useful links:
 \itemize{
+  \item \url{https://for-cast.github.io/spatialutils/}
   \item \url{https://github.com/FOR-CAST/spatialutils}
   \item Report bugs at \url{https://github.com/FOR-CAST/spatialutils/issues}
 }
